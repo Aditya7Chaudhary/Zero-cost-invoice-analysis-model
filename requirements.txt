@@ -1,0 +1,11 @@
+torch
+transformers
+unsloth
+opencv-python
+numpy
+rapidfuzz
+deep-translator
+ultralytics
+pycocotools
+pymupdf
+matplotlib
